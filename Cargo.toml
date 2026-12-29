@@ -1,11 +1,10 @@
 [package]
-name = "terminal_api"
+name = "rusty_terminal"
 version = "0.1.0"
 edition = "2024"
 
 [lib]
-name = "terminal_api"
-path = "src/terminal_api.rs"
+path = "src/rusty_terminal.rs"
 
 [dependencies]
 windows-sys = { version = "0.59", features = [
