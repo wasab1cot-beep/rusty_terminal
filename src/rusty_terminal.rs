@@ -319,7 +319,7 @@ pub fn begin_draw_directly() {
 
 pub fn end_draw_buffer(buffer: &mut String) {
     print!("{}", buffer);
-}
+}  
 
 pub fn restore_cursor() {
     print!("\x1b[?25h");
